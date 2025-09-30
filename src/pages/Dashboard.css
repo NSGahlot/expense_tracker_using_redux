@@ -1,0 +1,250 @@
+.dashboard-container {
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 20px;
+    background: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.1);
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+
+.dashboard-header {
+    display: flex;
+    justify-content: flex-end;
+    margin-bottom: 20px;
+}
+
+.logout-btn,
+.cart-btn {
+    background: #e63946;
+    color: #fff;
+    padding: 8px 16px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: 0.3s ease;
+    margin-left: 10px;
+}
+
+.logout-btn:hover,
+.cart-btn:hover {
+    background: #c1121f;
+}
+
+
+.dashboard-title {
+    text-align: center;
+    font-size: 28px;
+    margin-bottom: 25px;
+    color: #2d3142;
+}
+
+
+.expense-form {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+.expense-form div {
+    display: flex;
+    flex-direction: column;
+}
+
+.expense-form label {
+    font-weight: 600;
+    margin-bottom: 6px;
+    color: #333;
+}
+
+.expense-form input,
+.expense-form select {
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+.expense-form button {
+    grid-column: span 2;
+    padding: 12px;
+    background: #1d3557;
+    color: #fff;
+    font-size: 16px;
+    font-weight: 600;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.expense-form button:hover {
+    background: #457b9d;
+}
+
+
+.expenses-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+.expenses-table th,
+.expenses-table td {
+    border: 1px solid #ddd;
+    padding: 12px;
+    text-align: center;
+    font-size: 14px;
+}
+
+.expenses-table th {
+    background: #f1f1f1;
+    color: #333;
+}
+
+.expenses-table tr:nth-child(even) {
+    background: #fafafa;
+}
+
+.expenses-table button {
+    margin: 0 5px;
+    padding: 6px 12px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 13px;
+    transition: 0.3s ease;
+}
+
+
+.edit-btn {
+    background: #2a9d8f;
+    color: #fff;
+}
+
+.edit-btn:hover {
+    background: #21867a;
+}
+
+.delete-btn {
+    background: #e63946;
+    color: #fff;
+}
+
+.delete-btn:hover {
+    background: #c1121f;
+}
+
+
+.add-to-cart-btn {
+    background-color: red;
+    color: white;
+}
+
+.add-to-cart-btn:hover {
+    background-color: darkred;
+}
+
+
+.premium-btn {
+    background-color: orange;
+    color: white;
+}
+
+.premium-btn:hover {
+    background-color: darkorange;
+}
+
+.cart-container {
+    border: 1px solid #ddd;
+    padding: 20px;
+    margin: 30px 0;
+    border-radius: 10px;
+    background: #f9f9f9;
+    box-shadow: inset 0px 2px 6px rgba(0, 0, 0, 0.05);
+}
+
+.cart-container h2 {
+    margin-bottom: 15px;
+    font-size: 22px;
+    color: #1d3557;
+    text-align: center;
+}
+
+.cart-items {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.cart-items li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 15px;
+    margin-bottom: 10px;
+    background: #fff;
+    border-radius: 8px;
+    border: 1px solid #eee;
+    font-size: 15px;
+    transition: 0.2s ease;
+}
+
+.cart-items li:hover {
+    background: #f1f1f1;
+}
+
+.cart-info {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    color: #333;
+    font-weight: 500;
+    flex: 1;
+}
+
+.cart-actions {
+    display: flex;
+    gap: 5px;
+}
+
+.cart-actions button {
+    padding: 6px 10px;
+    background: #1d3557;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.cart-actions button:hover {
+    background: #457b9d;
+}
+
+
+@media (max-width: 768px) {
+    .expense-form {
+        grid-template-columns: 1fr;
+    }
+
+    .expense-form button {
+        grid-column: span 1;
+    }
+
+    .cart-items li {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 5px;
+    }
+
+    .cart-actions {
+        width: 100%;
+        justify-content: flex-start;
+    }
+}
+
